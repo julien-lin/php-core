@@ -33,7 +33,6 @@ class SessionRegenerationTest extends TestCase
         // Réinitialiser l'instance pour ce test
         $reflection = new ReflectionClass(Application::class);
         $property = $reflection->getProperty('instance');
-        $property->setAccessible(true);
         $property->setValue(null);
         
         $this->app = Application::create($this->testPath);
@@ -52,7 +51,6 @@ class SessionRegenerationTest extends TestCase
         // Réinitialiser l'instance singleton
         $reflection = new ReflectionClass(Application::class);
         $property = $reflection->getProperty('instance');
-        $property->setAccessible(true);
         $property->setValue(null);
     }
 
@@ -107,7 +105,6 @@ class SessionRegenerationTest extends TestCase
         // Réinitialiser l'application pour simuler une nouvelle requête
         $reflection = new ReflectionClass(Application::class);
         $property = $reflection->getProperty('started');
-        $property->setAccessible(true);
         $property->setValue($this->app, false);
         
         // Redémarrer (ne devrait pas régénérer car moins de 15 minutes)
@@ -138,7 +135,6 @@ class SessionRegenerationTest extends TestCase
         // Réinitialiser l'application pour simuler une nouvelle requête
         $reflection = new ReflectionClass(Application::class);
         $property = $reflection->getProperty('started');
-        $property->setAccessible(true);
         $property->setValue($this->app, false);
         
         // Redémarrer (devrait régénérer car plus de 15 minutes)
@@ -161,7 +157,6 @@ class SessionRegenerationTest extends TestCase
     {
         $reflection = new ReflectionClass(Application::class);
         $method = $reflection->getMethod('manageSessionRegeneration');
-        $method->setAccessible(true);
         
         // Démarrer la session
         $this->app->start();
@@ -214,7 +209,6 @@ class SessionRegenerationTest extends TestCase
         // Réinitialiser l'application
         $reflection = new ReflectionClass(Application::class);
         $property = $reflection->getProperty('started');
-        $property->setAccessible(true);
         $property->setValue($this->app, false);
         
         $firstSessionId = session_id();

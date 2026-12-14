@@ -88,7 +88,6 @@ class HashSecurityTest extends TestCase
         // mais on peut vérifier que le code utilise bien hash() et non md5()
         $reflection = new ReflectionClass(View::class);
         $method = $reflection->getMethod('getCacheFilePath');
-        $method->setAccessible(true);
         
         $view2 = new View('home/index', false);
         $cacheFilePath = $method->invoke($view2, $viewsPath, $partialsPath, ['title' => 'Test']);
@@ -108,7 +107,6 @@ class HashSecurityTest extends TestCase
         // Utiliser la réflexion pour accéder à la méthode privée
         $reflection = new ReflectionClass(ErrorHandler::class);
         $method = $reflection->getMethod('generateErrorPageHtml');
-        $method->setAccessible(true);
         
         // Générer une page d'erreur
         $html1 = $method->invoke($errorHandler, 404, 'Not Found', 'Page not found', []);
@@ -153,7 +151,6 @@ class HashSecurityTest extends TestCase
     {
         $reflection = new ReflectionClass(View::class);
         $method = $reflection->getMethod('getCacheFilePath');
-        $method->setAccessible(true);
         
         $view = new View('test/view', false);
         $sourceCode = file_get_contents(__DIR__ . '/../src/Core/View/View.php');

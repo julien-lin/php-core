@@ -16,7 +16,8 @@
         "validation",
         "session",
         "cache",
-        "caching"
+        "caching",
+        "php8.5"
     ],
     "homepage": "https://github.com/julien-lin/core-php",
     "license": "MIT",
@@ -32,14 +33,14 @@
         "source": "https://github.com/julien-lin/core-php"
     },
     "require": {
-        "php": ">=8.0",
-        "julienlinard/php-router": "^1.2.1",
-        "julienlinard/php-dotenv": "^1.0",
-        "julienlinard/php-cache": "^1.0",
-        "julienlinard/php-validator": "^1.0"
+        "php": "^8.5",
+        "julienlinard/php-router": "^2.0",
+        "julienlinard/php-dotenv": "^2.0",
+        "julienlinard/php-cache": "^2.0",
+        "julienlinard/php-validator": "^2.0"
     },
     "suggest": {
-        "julienlinard/php-vision": "^1.0 pour utiliser le moteur de template Vision avec syntaxe {{ variable }}"
+        "julienlinard/php-vision": "^2.0 pour utiliser le moteur de template Vision avec syntaxe {{ variable }}"
     },
     "autoload": {
         "psr-4": {
@@ -59,6 +60,5 @@
         "test-coverage": "phpunit --coverage-text"
     },
     "minimum-stability": "stable",
-    "prefer-stable": true,
-    "version": "1.4.6"
+    "prefer-stable": true
 }

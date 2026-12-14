@@ -184,7 +184,6 @@ class Phase1SecurityFixesTest extends TestCase
 
         // Utiliser la réflexion pour accéder à la méthode privée
         $reflectionMethod = new \ReflectionMethod(SimpleLogger::class, 'redactSensitiveData');
-        $reflectionMethod->setAccessible(true);
 
         $data = ['user' => 'john', 'password' => 'secret123', 'email' => 'john@example.com'];
         $redacted = $reflectionMethod->invoke($logger, $data);
@@ -198,7 +197,6 @@ class Phase1SecurityFixesTest extends TestCase
     {
         $logger = new SimpleLogger();
         $reflectionMethod = new \ReflectionMethod(SimpleLogger::class, 'redactSensitiveData');
-        $reflectionMethod->setAccessible(true);
 
         $data = [
             'access_token' => 'token_abc123',
@@ -218,7 +216,6 @@ class Phase1SecurityFixesTest extends TestCase
     {
         $logger = new SimpleLogger();
         $reflectionMethod = new \ReflectionMethod(SimpleLogger::class, 'redactSensitiveData');
-        $reflectionMethod->setAccessible(true);
 
         $data = [
             'user' => [
@@ -244,7 +241,6 @@ class Phase1SecurityFixesTest extends TestCase
     {
         $logger = new SimpleLogger();
         $reflectionMethod = new \ReflectionMethod(SimpleLogger::class, 'redactSensitiveData');
-        $reflectionMethod->setAccessible(true);
 
         $data = [
             'PASSWORD' => 'secret',
@@ -268,7 +264,6 @@ class Phase1SecurityFixesTest extends TestCase
 
         // Utiliser la réflexion pour accéder à la méthode privée
         $reflectionMethod = new \ReflectionMethod(ErrorHandler::class, 'redactSensitiveData');
-        $reflectionMethod->setAccessible(true);
 
         $data = [
             'username' => 'admin',

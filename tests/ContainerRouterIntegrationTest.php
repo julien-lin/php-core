@@ -30,7 +30,6 @@ class ContainerRouterIntegrationTest extends TestCase
         // Réinitialiser l'instance pour ce test
         $reflection = new ReflectionClass(Application::class);
         $property = $reflection->getProperty('instance');
-        $property->setAccessible(true);
         $property->setValue(null);
         
         $this->app = Application::create($this->testPath);
@@ -43,7 +42,6 @@ class ContainerRouterIntegrationTest extends TestCase
         // Réinitialiser l'instance singleton
         $reflection = new ReflectionClass(Application::class);
         $property = $reflection->getProperty('instance');
-        $property->setAccessible(true);
         $property->setValue(null);
     }
 

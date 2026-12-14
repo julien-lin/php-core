@@ -30,7 +30,6 @@ class ApplicationTest extends TestCase
         // Réinitialiser l'instance singleton pour les tests
         $reflection = new \ReflectionClass(Application::class);
         $property = $reflection->getProperty('instance');
-        $property->setAccessible(true);
         $property->setValue(null);
     }
 
@@ -39,7 +38,6 @@ class ApplicationTest extends TestCase
         // Réinitialiser l'instance pour ce test
         $reflection = new \ReflectionClass(Application::class);
         $property = $reflection->getProperty('instance');
-        $property->setAccessible(true);
         $property->setValue(null);
         
         $app = Application::create($this->testPath);
@@ -53,7 +51,6 @@ class ApplicationTest extends TestCase
         // Réinitialiser l'instance pour ce test
         $reflection = new \ReflectionClass(Application::class);
         $property = $reflection->getProperty('instance');
-        $property->setAccessible(true);
         $property->setValue(null);
         
         $app1 = Application::create($this->testPath);
@@ -67,7 +64,6 @@ class ApplicationTest extends TestCase
         // Réinitialiser l'instance pour ce test
         $reflection = new \ReflectionClass(Application::class);
         $property = $reflection->getProperty('instance');
-        $property->setAccessible(true);
         $property->setValue(null);
         
         $app = Application::create($this->testPath);
@@ -81,7 +77,6 @@ class ApplicationTest extends TestCase
         // Réinitialiser l'instance pour ce test
         $reflection = new \ReflectionClass(Application::class);
         $property = $reflection->getProperty('instance');
-        $property->setAccessible(true);
         $property->setValue(null);
         
         $app = Application::create($this->testPath);
@@ -95,7 +90,6 @@ class ApplicationTest extends TestCase
         // Réinitialiser l'instance pour ce test
         $reflection = new \ReflectionClass(Application::class);
         $property = $reflection->getProperty('instance');
-        $property->setAccessible(true);
         $property->setValue(null);
         
         $app = Application::create($this->testPath);
@@ -111,7 +105,6 @@ class ApplicationTest extends TestCase
         // Réinitialiser l'instance pour ce test
         $reflection = new \ReflectionClass(Application::class);
         $property = $reflection->getProperty('instance');
-        $property->setAccessible(true);
         $property->setValue(null);
         
         $app = Application::getInstanceOrCreate($this->testPath);
@@ -125,7 +118,6 @@ class ApplicationTest extends TestCase
         // Réinitialiser l'instance pour ce test
         $reflection = new \ReflectionClass(Application::class);
         $property = $reflection->getProperty('instance');
-        $property->setAccessible(true);
         $property->setValue(null);
         
         $app1 = Application::create($this->testPath);
@@ -139,7 +131,6 @@ class ApplicationTest extends TestCase
         // Réinitialiser l'instance pour ce test
         $reflection = new \ReflectionClass(Application::class);
         $property = $reflection->getProperty('instance');
-        $property->setAccessible(true);
         $property->setValue(null);
         
         $this->expectException(\RuntimeException::class);
@@ -153,7 +144,6 @@ class ApplicationTest extends TestCase
         // Réinitialiser l'instance pour ce test
         $reflection = new \ReflectionClass(Application::class);
         $property = $reflection->getProperty('instance');
-        $property->setAccessible(true);
         $property->setValue(null);
         
         Application::create($this->testPath);
@@ -167,7 +157,6 @@ class ApplicationTest extends TestCase
         // Réinitialiser l'instance pour ce test
         $reflection = new \ReflectionClass(Application::class);
         $property = $reflection->getProperty('instance');
-        $property->setAccessible(true);
         $property->setValue(null);
         
         $this->expectException(\RuntimeException::class);
@@ -181,7 +170,6 @@ class ApplicationTest extends TestCase
         // Réinitialiser l'instance pour ce test
         $reflection = new \ReflectionClass(Application::class);
         $property = $reflection->getProperty('instance');
-        $property->setAccessible(true);
         $property->setValue(null);
         
         $app = Application::create($this->testPath);
@@ -195,7 +183,6 @@ class ApplicationTest extends TestCase
         // Réinitialiser l'instance pour ce test
         $reflection = new \ReflectionClass(Application::class);
         $property = $reflection->getProperty('instance');
-        $property->setAccessible(true);
         $property->setValue(null);
         
         $app = Application::create($this->testPath);
@@ -209,7 +196,6 @@ class ApplicationTest extends TestCase
         // Réinitialiser l'instance pour ce test
         $reflection = new \ReflectionClass(Application::class);
         $property = $reflection->getProperty('instance');
-        $property->setAccessible(true);
         $property->setValue(null);
         
         $app = Application::create($this->testPath);
@@ -225,7 +211,6 @@ class ApplicationTest extends TestCase
         // Réinitialiser l'instance pour ce test
         $reflection = new \ReflectionClass(Application::class);
         $property = $reflection->getProperty('instance');
-        $property->setAccessible(true);
         $property->setValue(null);
         
         $app = Application::create($this->testPath);
@@ -242,7 +227,6 @@ class ApplicationTest extends TestCase
         // Réinitialiser l'instance pour ce test
         $reflection = new \ReflectionClass(Application::class);
         $property = $reflection->getProperty('instance');
-        $property->setAccessible(true);
         $property->setValue(null);
         
         $app = Application::create($this->testPath);
@@ -256,7 +240,6 @@ class ApplicationTest extends TestCase
         // Réinitialiser l'instance pour ce test
         $reflection = new \ReflectionClass(Application::class);
         $property = $reflection->getProperty('instance');
-        $property->setAccessible(true);
         $property->setValue(null);
         
         $app = Application::create($this->testPath);
@@ -272,7 +255,6 @@ class ApplicationTest extends TestCase
         // Réinitialiser l'instance pour ce test
         $reflection = new \ReflectionClass(Application::class);
         $property = $reflection->getProperty('instance');
-        $property->setAccessible(true);
         $property->setValue(null);
         
         $app = Application::create($this->testPath);
@@ -308,7 +290,6 @@ class ApplicationTest extends TestCase
         // Réinitialiser l'instance pour ce test
         $reflection = new \ReflectionClass(Application::class);
         $property = $reflection->getProperty('instance');
-        $property->setAccessible(true);
         $property->setValue(null);
         
         $app = Application::create($this->testPath);
@@ -334,7 +315,6 @@ class ApplicationTest extends TestCase
         // Réinitialiser l'instance pour ce test
         $reflection = new \ReflectionClass(Application::class);
         $property = $reflection->getProperty('instance');
-        $property->setAccessible(true);
         $property->setValue(null);
         
         $app = Application::create($this->testPath);

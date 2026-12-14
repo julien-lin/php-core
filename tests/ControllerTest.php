@@ -23,7 +23,6 @@ class ControllerTest extends TestCase
         // Réinitialiser l'instance pour ce test
         $reflection = new \ReflectionClass(Application::class);
         $property = $reflection->getProperty('instance');
-        $property->setAccessible(true);
         $property->setValue(null);
         
         Application::create($this->testPath);
@@ -39,7 +38,6 @@ class ControllerTest extends TestCase
         // Réinitialiser l'instance singleton
         $reflection = new \ReflectionClass(Application::class);
         $property = $reflection->getProperty('instance');
-        $property->setAccessible(true);
         $property->setValue(null);
     }
 
